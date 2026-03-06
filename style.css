@@ -1,0 +1,494 @@
+/* Signup / Login Page */
+.auth-body {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.auth-container {
+  background: #fff;
+  padding: 30px 40px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.auth-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.auth-container input,
+.auth-container select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.auth-container button {
+  width: 100%;
+  padding: 10px;
+  background: #2575fc;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.auth-container button:hover {
+  background: #1a5ed8;
+}
+
+.auth-container p {
+  text-align: center;
+  margin-top: 15px;
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: #333;
+}
+
+header {
+  background: #ffffff;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  color: #2575fc;
+}
+
+nav a {
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+  color: #2575fc;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  background: white;
+}
+
+.hero img {
+  width: 350px;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h2 {
+  font-size: 36px;
+  color: #6a11cb;
+}
+
+.hero-text p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #2575fc;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 15px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  background: #f4f6ff;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.card img {
+  width: 80px;
+}
+
+.card h3 {
+  color: #2575fc;
+}
+.hero-img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  display: block;
+}
+.disabilities {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  padding: 50px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  width: 260px;
+  text-align: center;
+  text-decoration: none;
+  color: #000;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 15px;
+}
+/* Page background */
+.treatment-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* Card */
+.treatment-card {
+  background: #ffffff;
+  padding: 40px;
+  max-width: 600px;
+  width: 100%;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.treatment-card h1 {
+  color: #4c1d95;
+  margin-bottom: 20px;
+}
+
+/* Image */
+.treatment-img {
+  width: 260px;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+/* List */
+.treatment-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.treatment-card li {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #333;
+}
+
+.treatment-card li::before {
+  content: "✔ ";
+  color: green;
+}
+/* 🚀 GLOBAL Back to Dashboard Button – works for ALL pages */
+a[href="/dashboard"] {
+  display: inline-block;
+  background: linear-gradient(135deg, #1f2933, #111827);
+  color: #ffffff !important;
+  padding: 14px 38px;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none !important;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+  transition: all 0.3s ease;
+}
+
+/* ✨ Hover magic */
+a[href="/dashboard"]:hover {
+  transform: translateY(-4px) scale(1.05);
+  background: linear-gradient(135deg, #000000, #1f2933);
+  box-shadow: 0 0 35px rgba(255,255,255,0.55);
+}
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+  }
+  50% {
+    box-shadow: 0 0 35px rgba(255,255,255,0.65);
+  }
+  100% {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+  }
+}
+
+a[href="/dashboard"] {
+  animation: glowPulse 2.5s infinite ease-in-out;
+}
+.card {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease;
+}
+
+.card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* ===== THEMES ===== */
+.theme-physical {
+  background: linear-gradient(120deg, #fbc2eb, #a6c1ee);
+}
+
+.theme-visual {
+  background: linear-gradient(120deg, #89f7fe, #66a6ff);
+}
+
+.theme-hearing {
+  background: linear-gradient(120deg, #c471f5, #fa71cd);
+}
+
+.theme-intellectual {
+  background: linear-gradient(120deg, #a8e063, #56ab2f);
+}
+.eligibility-container {
+  width: 350px;
+  margin: 100px auto;
+  padding: 30px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.eligibility-container h2 {
+  margin-bottom: 20px;
+}
+
+.eligibility-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.eligibility-container button {
+  width: 100%;
+  padding: 12px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.eligibility-container button:hover {
+  background: #4338ca;
+}
+.auth-body {
+  height: 100vh;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.auth-box {
+  background: white;
+  width: 360px;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.auth-box h2 {
+  margin-bottom: 10px;
+  color: #1e3a8a;
+}
+
+.sub-text {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.auth-box button:hover {
+  background: #1e40af;
+}
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.profile-body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-container {
+  background: #ffffff;
+  width: 420px;
+  padding: 30px 35px;
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.profile-container h2 {
+  text-align: center;
+  margin-bottom: 5px;
+  color: #1e40af;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.form-group textarea {
+  resize: none;
+  height: 70px;
+}
+
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1e40af;
+}
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#f5f7fb;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:#2c3e50;
+color:white;
+padding:15px 30px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin-left:15px;
+font-weight:bold;
+}
+
+.navbar a:hover{
+color:#f1c40f;
+}
+
+/* MAIN CONTAINER */
+
+.container{
+padding:40px;
+}
+
+/* CARD DESIGN */
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+margin-bottom:20px;
+}
+
+/* BUTTON */
+
+.btn{
+background:#3498db;
+color:white;
+padding:10px 18px;
+border-radius:6px;
+text-decoration:none;
+}
+
+.btn:hover{
+background:#2980b9;
+}

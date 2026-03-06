@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to right,#2563eb,#1e40af);
+font-family:Arial;
+}
+
+.box{
+background:white;
+padding:30px;
+width:320px;
+border-radius:10px;
+text-align:center;
+}
+
+input,button{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+background:#2563eb;
+color:white;
+border:none;
+cursor:not-allowed;
+opacity:0.5;
+}
+
+button.enabled{
+cursor:pointer;
+opacity:1;
+}
+
+#msg{
+font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Login</h2>
+
+<form action="/login" method="POST">
+
+<input type="email" name="email" placeholder="Email" required>
+
+<input type="password" name="password" placeholder="Password" required>
+
+<input
+type="number"
+id="percentage"
+name="percentage"
+placeholder="Disability %"
+min="0"
+max="100"
+required
+>
+
+<p id="msg"></p>
+
+<button id="loginBtn" disabled>Login</button>
+
+</form>
+
+</div>
+
+<script>
+
+const percent = document.getElementById("percentage");
+const btn = document.getElementById("loginBtn");
+const msg = document.getElementById("msg");
+
+percent.addEventListener("input", function(){
+
+const value = Number(this.value);
+
+if(value >= 40){
+msg.innerText="✅ Eligible";
+msg.style.color="green";
+btn.disabled=false;
+btn.classList.add("enabled");
+}else{
+msg.innerText="❌ Minimum 40% required";
+msg.style.color="red";
+btn.disabled=true;
+btn.classList.remove("enabled");
+}
+
+});
+
+</script>
+
+</body>
+</html>

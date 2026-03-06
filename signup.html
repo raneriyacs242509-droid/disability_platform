@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Signup</title>
+
+<style>
+body{
+font-family:Arial;
+background:#f4f4f4;
+}
+
+.form-box{
+width:400px;
+margin:80px auto;
+background:white;
+padding:30px;
+border-radius:8px;
+}
+
+input,select,button{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="form-box">
+<h2>Signup</h2>
+
+<form action="/signup" method="POST">
+
+<input type="text" name="name" placeholder="Full Name" required>
+
+<input type="email" name="email" placeholder="Email" required>
+
+<input type="password" name="password" placeholder="Password" required>
+
+<select name="disability" required>
+<option value="">Select Disability</option>
+<option value="Physical">Physical</option>
+<option value="Visual">Visual</option>
+<option value="Hearing">Hearing</option>
+<option value="Intellectual">Intellectual</option>
+</select>
+
+<input
+type="number"
+name="percentage"
+placeholder="Disability Percentage"
+min="0"
+max="100"
+required
+>
+
+<button type="submit">Create Account</button>
+
+</form>
+</div>
+
+</body>
+</html>

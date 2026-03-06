@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* THEMES */
+.visual {
+  background: linear-gradient(120deg, #a18cd1, #fbc2eb);
+}
+
+.hearing {
+  background: linear-gradient(120deg, #43e97b, #38f9d7);
+}
+
+.physical {
+  background: linear-gradient(120deg, #f7971e, #ffd200);
+}
+
+.intellectual {
+  background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+}
+
+/* CONTAINER */
+.container {
+  background: white;
+  width: 900px;
+  max-width: 95%;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 34px;
+  color: #2c3e50;
+}
+
+.header p {
+  color: #555;
+  margin-top: 10px;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  padding: 25px;
+  border-radius: 16px;
+  color: white;
+  transition: 0.35s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+/* CARD COLOR */
+.visual .card { background: linear-gradient(135deg, #667eea, #764ba2); }
+.hearing .card { background: linear-gradient(135deg, #11998e, #38ef7d); }
+.physical .card { background: linear-gradient(135deg, #f83600, #f9d423); }
+.intellectual .card { background: linear-gradient(135deg, #ff6a88, #ff99ac); }
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card ul {
+  padding-left: 20px;
+}
+
+.card li {
+  margin: 10px 0;
+}
+
+/* BACK BUTTON */
+.back-btn {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.back-btn a {
+  text-decoration: none;
+  padding: 12px 35px;
+  border-radius: 30px;
+  font-weight: bold;
+  color: white;
+  background: #2c3e50;
+  transition: 0.3s;
+}
+
+.back-btn a:hover {
+  background: black;
+}
